@@ -7,3 +7,7 @@ Web-программирование. JavaScript, HTML, CSS, jquery, d3js, plotl
 ## 2. [Подготовка данных Сервиса БРС в mongodb](grade_mongo)
 
 серверный Javascript: NodeJS, Mongodb, поиск, фильтрация данных.
+
+## 3. [Улучшение таблицы баллов Сервиса БРС](grade_tabulator)
+
+JavaScript, HTML, PHP, twig
