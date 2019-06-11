@@ -4,6 +4,6 @@ Web-программирование. JavaScript, HTML, CSS, jquery, d3js, plotl
 
 по аналогии с https://www.answerminer.com/calculators/correlation-test/
 
-## 1. [Подготовка данных Сервиса БРС в mongodb](grade_mongo)
+## 2. [Подготовка данных Сервиса БРС в mongodb](grade_mongo)
 
 серверный Javascript: NodeJS, Mongodb, поиск, фильтрация данных.
