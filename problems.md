@@ -20,6 +20,6 @@ JavaScript, HTML, PHP, twig
 
 Graylog, графики, анализ данных
 
-## 4. [Другой эксперимент с tobii eyex](tobii_border)
+## 6. [Другой эксперимент с tobii eyex](tobii_border)
 
 .NET/Python, [примеры использования tobii core SDK в .NET](https://developer.tobii.com/consumer-eye-trackers__trashed/stream-engine/getting-started/)
