@@ -15,3 +15,11 @@ JavaScript, HTML, PHP, twig
 ## 4. [Эксперимент с tobii eyex](tobii_targeting)
 
 .NET/Python, tobii eyex SDK
+
+## 5. [Анализ нагрузки на Сервис БРС](grade-logs)
+
+Graylog, графики, анализ данных
+
+## 4. [Другой эксперимент с tobii eyex](tobii_border)
+
+.NET/Python, tobii eyex SDK
