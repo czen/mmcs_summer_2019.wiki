@@ -14,7 +14,7 @@ JavaScript, HTML, PHP, twig
 
 ## 4. [Эксперимент с tobii eyex](tobii_targeting)
 
-.NET/Python, tobii eyex SDK
+.NET/Python, [примеры использования tobii core SDK в .NET](https://developer.tobii.com/consumer-eye-trackers__trashed/stream-engine/getting-started/)
 
 ## 5. [Анализ нагрузки на Сервис БРС](grade-logs)
 
