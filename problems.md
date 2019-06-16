@@ -11,3 +11,7 @@ Web-программирование. JavaScript, HTML, CSS, jquery, d3js, plotl
 ## 3. [Улучшение таблицы баллов Сервиса БРС](grade_tabulator)
 
 JavaScript, HTML, PHP, twig
+
+## 4. [Эксперимент с tobii eyex](tobii_targeting)
+
+.NET/Python, tobii eyex SDK
