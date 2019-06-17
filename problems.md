@@ -31,3 +31,7 @@ linux, bash, docker, redash, mongodb
 ## 8. [Настройка vscode на сервере](grade-dev-vscode)
 
 linux, bash, docker, visual studio code
+
+## 9. [Добавление авторизации в приложение базы данных с REST API](pentane-api-auth)
+
+веб-программирование, python, mysql, HTTP
