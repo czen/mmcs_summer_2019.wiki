@@ -26,7 +26,7 @@ Graylog, графики, анализ данных
 
 ## 7. [Настройка docker-контейнеров redash для визуализации данных grade.sfedu.ru](redash-setup)
 
-linux, bash, docker, redash, mongodb
+linux, bash, docker, redash, mongodb, Сервис БРС
 
 ## 8. [Настройка vscode на сервере](grade-dev-vscode)
 
@@ -35,3 +35,8 @@ linux, bash, docker, visual studio code
 ## 9. [Добавление авторизации в приложение базы данных с REST API](pentane-api-auth)
 
 веб-программирование, python, mysql, HTTP
+
+## 10. [Визуализация данных из БД postgresql grade.sfedu.ru в redash](redash-postgres)
+
+redash, postgresql, SQL, Сервис БРС
+
