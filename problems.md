@@ -43,3 +43,7 @@ redash, postgresql, SQL, Сервис БРС
 ## 11. [Пример использования контроллера leap motion](leap-examples)
 
 с++, leap motion SDK
+
+## 11. [Логи gitlab в graylog](gitlab-graylog)
+
+## 12. ...
