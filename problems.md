@@ -27,3 +27,7 @@ Graylog, графики, анализ данных
 ## 7. [Настройка docker-контейнеров redash для визуализации данных grade.sfedu.ru](redash-setup)
 
 linux, bash, docker, redash, mongodb
+
+## 8. [Настройка vscode на сервере](grade-dev-vscode)
+
+linux, bash, docker, visual studio code
