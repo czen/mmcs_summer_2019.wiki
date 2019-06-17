@@ -40,3 +40,6 @@ linux, bash, docker, visual studio code
 
 redash, postgresql, SQL, Сервис БРС
 
+## 11. [Пример использования контроллера leap motion](leap-examples)
+
+с++, leap motion SDK
