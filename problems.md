@@ -52,6 +52,6 @@ Linux, bash, graylog
 
 Linux, docker, nginx
 
-## 14. [Добавить поддержку подзадач в приложение myTinyTodo](https://github.com/drahmel/myTinyTodo)
+## 14. [Добавить поддержку подзадач в приложение myTinyTodo](mytinytodo_subtasks)
 
 PHP, MySQL, JavaScript, HTML
