@@ -46,4 +46,8 @@ redash, postgresql, SQL, Сервис БРС
 
 ## 11. [Логи gitlab в graylog](gitlab-graylog)
 
-## 12. ...
+Linux, bash, graylog
+
+## 12. [Упаковать web-приложение Rstudio для Yunohost под Docker](yunohost-rstudio)
+
+Linux, docker, nginx
