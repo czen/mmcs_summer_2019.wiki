@@ -51,3 +51,7 @@ Linux, bash, graylog
 ## 13. [Упаковать web-приложение Rstudio для Yunohost под Docker](yunohost-rstudio)
 
 Linux, docker, nginx
+
+## 14. [Добавить поддержку подзадач в приложение myTinyTodo](https://github.com/drahmel/myTinyTodo)
+
+PHP, MySQL, JavaScript, HTML
