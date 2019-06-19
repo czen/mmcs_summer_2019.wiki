@@ -44,10 +44,10 @@ redash, postgresql, SQL, Сервис БРС
 
 с++, leap motion SDK
 
-## 11. [Логи gitlab в graylog](gitlab-graylog)
+## 12. [Логи gitlab в graylog](gitlab-graylog)
 
 Linux, bash, graylog
 
-## 12. [Упаковать web-приложение Rstudio для Yunohost под Docker](yunohost-rstudio)
+## 13. [Упаковать web-приложение Rstudio для Yunohost под Docker](yunohost-rstudio)
 
 Linux, docker, nginx
