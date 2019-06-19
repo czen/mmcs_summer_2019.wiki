@@ -56,6 +56,6 @@ Linux, docker, nginx
 
 PHP, MySQL, JavaScript, HTML
 
-## 13. [Упаковать web-приложение Triggerhappy для Yunohost под Docker](yunohost-triggerhappy)
+## 15. [Упаковать web-приложение Triggerhappy для Yunohost под Docker](yunohost-triggerhappy)
 
 Linux, docker, nginx
