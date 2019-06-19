@@ -55,3 +55,7 @@ Linux, docker, nginx
 ## 14. [Добавить поддержку подзадач в приложение myTinyTodo](mytinytodo_subtasks)
 
 PHP, MySQL, JavaScript, HTML
+
+## 13. [Упаковать web-приложение Triggerhappy для Yunohost под Docker](yunohost-triggerhappy)
+
+Linux, docker, nginx
