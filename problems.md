@@ -59,3 +59,5 @@ PHP, MySQL, JavaScript, HTML
 ## 15. [Упаковать web-приложение Triggerhappy для Yunohost под Docker](yunohost-triggerhappy)
 
 Linux, docker, nginx
+
+## 16. [Ускорение программ на ПЛИС с помощью co-design в TCE](tce-example)
