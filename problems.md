@@ -61,3 +61,7 @@ PHP, MySQL, JavaScript, HTML
 Linux, docker, nginx
 
 ## 16. [Ускорение программ на ПЛИС с помощью co-design в TCE](tce-example)
+
+Linux, C++, VHDL, ПЛИС
+
+
