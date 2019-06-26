@@ -64,4 +64,9 @@ Linux, docker, nginx
 
 Linux, C++, VHDL, ПЛИС
 
+## 17. [Автоматическое создание коллажа из pdf файлов](pdf_collage)
+
+???
+
+
 
