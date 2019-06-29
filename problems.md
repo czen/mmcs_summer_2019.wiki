@@ -72,3 +72,14 @@ Linux, C++, VHDL, ПЛИС
 
 перебор вариантов
 
+## 19 [Мастер поддержки БРС](grade_support_master)
+
+web, javascript, php, sql, html
+
+## 20 [Gitlab devops](gitlab_devops)
+
+linux, bash, windows, powershell, git, CI
+
+
+
+
