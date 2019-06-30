@@ -81,7 +81,6 @@ web, javascript, php, sql, html
 linux, bash, windows, powershell, git, CI
 
 ## 21 [Изменение текста заданных программ для контроля плагиата] (водяные знаки в тексте)
-(code_watermarks)
 
 любой язык программирования, обработка текста
 
