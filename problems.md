@@ -87,3 +87,9 @@ linux, bash, windows, powershell, git, CI
 ## 22 [Управление веб-приложением snipe-it через HTTP API](snipeit_api)
 
 REST API, python, http
+
+## 23. [Обработка данных о фиксации взгляда от tobii eyex](tobii_fixations)
+
+.NET/Python, [примеры использования tobii core SDK в .NET](https://developer.tobii.com/consumer-eye-trackers__trashed/stream-engine/getting-started/)
+
+
