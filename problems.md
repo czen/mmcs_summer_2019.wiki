@@ -87,11 +87,3 @@ linux, bash, windows, powershell, git, CI
 ## 22 [Управление веб-приложением snipe-it через HTTP API](snipeit_api)
 
 REST API, python, http
-
-## 23
-
-## 24
-
-## 25
-
-
